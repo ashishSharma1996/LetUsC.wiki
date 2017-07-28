@@ -7,4 +7,4 @@
 * Encoded/Decoded String
 
 ### Example
-![](images/CIPHER)
+![](images/CIPHER.png)
