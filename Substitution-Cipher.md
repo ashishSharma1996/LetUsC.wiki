@@ -1,10 +1,10 @@
 ## Substitution Cipher
 ### Input
-*Depth
-*String
+* Depth
+* String
 
 ### Output
-*Encoded/Decoded String
+* Encoded/Decoded String
 
 ### Example
 ![](images/CIPHER)
