@@ -7,4 +7,4 @@
 * Encoded/Decoded String
 
 ### Example
-![](/images/CIPHER.png)
+![output](https://github.com/ashishSharma1996/LetUsC/blob/master/images/CIPHER.png)
